@@ -1,0 +1,5 @@
+@media (max-width: 600px) {
+  .root-layout {
+    padding: var(--space-8);
+  }
+} 
